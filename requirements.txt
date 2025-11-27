@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+Pillow
+Werkzeug
+qrcode
+twilio
+gunicorn
